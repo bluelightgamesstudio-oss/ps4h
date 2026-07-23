@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#121212">
+    <title>GoldHEN Loader</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <!-- ===== الهيدر الرئيسي ===== -->
+    <header class="header">
+        <h1 class="header-title">GoldHEN Loader</h1>
+        <p class="header-subtitle">محمّل GoldHEN لجهاز PS4</p>
+    </header>
+
+    <!-- ===== صندوق حالة الاتصال والتنفيذ ===== -->
+    <div class="status-box" id="statusBox">
+        <span class="status-icon" id="statusIcon">●</span>
+        <span class="status-text" id="statusText">جاهز</span>
+    </div>
+
+    <!-- ===== شبكة الأزرار الرئيسية ===== -->
+    <div class="button-grid">
+        <!-- الزر الرئيسي لتفعيل GoldHEN -->
+        <button class="btn btn-primary" id="btnGoldHEN" onclick="loadGoldHEN()">
+            <span class="btn-icon">⚡</span>
+            <span class="btn-label">تفعيل GoldHEN</span>
+        </button>
+
+        <!-- زر إعادة تشغيل المتصفح -->
+        <button class="btn btn-secondary" onclick="reloadPage()">
+            <span class="btn-icon">🔄</span>
+            <span class="btn-label">إعادة تحميل</span>
+        </button>
+
+        <!-- زر فتح مساحة التخزين -->
+        <button class="btn btn-secondary" onclick="openStorage()">
+            <span class="btn-icon">💾</span>
+            <span class="btn-label">مساحة التخزين</span>
+        </button>
+
+        <!-- زر مسح الكاش المحلي -->
+        <button class="btn btn-secondary" onclick="clearCache()">
+            <span class="btn-icon">🗑️</span>
+            <span class="btn-label">مسح الكاش</span>
+        </button>
+
+        <!-- زر عرض معلومات الجهاز -->
+        <button class="btn btn-secondary" onclick="showDeviceInfo()">
+            <span class="btn-icon">ℹ️</span>
+            <span class="btn-label">معلومات الجهاز</span>
+        </button>
+
+        <!-- زر عرض السجلات -->
+        <button class="btn btn-secondary" onclick="showLogs()">
+            <span class="btn-icon">📋</span>
+            <span class="btn-label">السجلات</span>
+        </button>
+    </div>
+
+    <!-- ===== الشريط السفلي ===== -->
+    <footer class="footer">
+        <p>Copyright &copy; 2024 - All Rights Reserved</p>
+        <p class="footer-offline">⚡ العمل بدون إنترنت مدعوم</p>
+    </footer>
+
+    <!-- ===== ملف الجافاسكربت الرئيسي ===== -->
+    <script src="main.js"></script>
+</body>
+</html>

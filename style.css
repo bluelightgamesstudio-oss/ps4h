@@ -1,0 +1,260 @@
+/* ===== إعادة تعيين الأنماط الأساسية ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== متغيرات الألوان للثيم الداكن ===== */
+:root {
+    --bg-primary: #121212;        /* الخلفية الرئيسية الداكنة */
+    --bg-secondary: #1e1e1e;      /* خلفية العناصر الفرعية */
+    --bg-card: #252525;           /* خلفية البطاقات */
+    --text-primary: #e0e0e0;      /* النص الرئيسي */
+    --text-secondary: #a0a0a0;    /* النص الثانوي */
+    --accent-blue: #1a73e8;       /* اللون الأزرق الرئيسي */
+    --accent-blue-hover: #1565c0; /* أزرق عند المرور */
+    --accent-green: #00c853;      /* أخضر للنجاح */
+    --accent-orange: #ff9800;     /* برتقالي للتحذير */
+    --accent-red: #f44336;        /* أحمر للخطأ */
+    --border-color: #333;         /* لون الحدود */
+    --shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* ===== تنسيق عام للجسم ===== */
+body {
+    font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+    background-color: var(--bg-primary);
+    color: var(--text-primary);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    line-height: 1.6;
+    /* دعم CRT/TV للشاشات المدمجة */
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+/* ===== تنسيق الهيدر ===== */
+.header {
+    text-align: center;
+    margin-bottom: 24px;
+    padding: 20px;
+    background: var(--bg-secondary);
+    border-radius: 12px;
+    width: 100%;
+    max-width: 600px;
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow);
+}
+
+.header-title {
+    font-size: 2rem;
+    color: var(--accent-blue);
+    margin-bottom: 8px;
+}
+
+.header-subtitle {
+    font-size: 1rem;
+    color: var(--text-secondary);
+}
+
+/* ===== صندوق الحالة ===== */
+.status-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--bg-card);
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+    width: 100%;
+    max-width: 600px;
+    border: 1px solid var(--border-color);
+    font-size: 0.95rem;
+}
+
+.status-icon {
+    font-size: 1.2rem;
+    color: var(--accent-green);
+    transition: color 0.3s ease;
+}
+
+.status-icon.loading {
+    color: var(--accent-orange);
+}
+
+.status-icon.error {
+    color: var(--accent-red);
+}
+
+.status-text {
+    color: var(--text-secondary);
+}
+
+/* ===== شبكة الأزرار ===== */
+.button-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 14px;
+    width: 100%;
+    max-width: 600px;
+    margin-bottom: 24px;
+}
+
+/* ===== تنسيق الزر الأساسي ===== */
+.btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 16px 12px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 0.95rem;
+    font-family: inherit;
+    color: #fff;
+    min-height: 80px;
+    -webkit-tap-highlight-color: transparent;
+    /* دعم التحكم بأزرار يد التحكم */
+    outline: none;
+}
+
+/* ===== الزر الرئيسي (GoldHEN) ===== */
+.btn-primary {
+    background: linear-gradient(135deg, var(--accent-blue), #1565c0);
+    box-shadow: 0 4px 15px rgba(26, 115, 232, 0.4);
+    grid-column: 1 / -1; /* يمتد لعرض كامل */
+    min-height: 100px;
+    font-size: 1.15rem;
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+    background: linear-gradient(135deg, #1565c0, #0d47a1);
+    box-shadow: 0 6px 20px rgba(26, 115, 232, 0.6);
+    transform: translateY(-2px);
+}
+
+.btn-primary:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 10px rgba(26, 115, 232, 0.3);
+}
+
+/* ===== الزر الثانوي ===== */
+.btn-secondary {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus {
+    background: #2a2a2a;
+    border-color: var(--accent-blue);
+    transform: translateY(-1px);
+}
+
+.btn-secondary:active {
+    transform: translateY(0);
+}
+
+/* ===== أيقونة الزر ===== */
+.btn-icon {
+    font-size: 1.5rem;
+}
+
+/* ===== تنسيق الشريط السفلي ===== */
+.footer {
+    text-align: center;
+    padding: 16px;
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+    margin-top: auto;
+    width: 100%;
+    max-width: 600px;
+}
+
+.footer p {
+    margin-bottom: 4px;
+}
+
+.footer-offline {
+    color: var(--accent-green);
+    font-size: 0.8rem;
+}
+
+/* ===== التكيف مع شاشات التلفزيون (PS4 Browser) ===== */
+@media (min-width: 1280px) {
+    body {
+        padding: 40px;
+    }
+
+    .header-title {
+        font-size: 2.5rem;
+    }
+
+    .header-subtitle {
+        font-size: 1.2rem;
+    }
+
+    .button-grid {
+        max-width: 800px;
+        gap: 20px;
+    }
+
+    .btn {
+        padding: 20px 16px;
+        font-size: 1.1rem;
+        min-height: 100px;
+    }
+
+    .btn-primary {
+        min-height: 120px;
+        font-size: 1.3rem;
+    }
+
+    .btn-icon {
+        font-size: 2rem;
+    }
+}
+
+/* ===== التكيف مع الشاشات الصغيرة ===== */
+@media (max-width: 480px) {
+    .header-title {
+        font-size: 1.5rem;
+    }
+
+    .button-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .btn {
+        padding: 14px 10px;
+        min-height: 70px;
+    }
+
+    .btn-primary {
+        grid-column: 1 / -1;
+    }
+}
+
+/* ===== تأثيرات الحركة ===== */
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.5; }
+}
+
+.status-icon.loading {
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* ===== دعم الاتجاه RTL ===== */
+[lang="ar"] .btn-icon {
+    margin-left: 0;
+}

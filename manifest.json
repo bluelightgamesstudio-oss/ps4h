@@ -1,0 +1,12 @@
+{
+    "name": "GoldHEN Loader",
+    "short_name": "GoldHEN",
+    "description": "محمّل GoldHEN لجهاز PS4",
+    "start_url": "./index.html",
+    "display": "standalone",
+    "background_color": "#121212",
+    "theme_color": "#1a73e8",
+    "lang": "ar",
+    "dir": "rtl",
+    "icons": []
+}
